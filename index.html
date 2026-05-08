@@ -1,20 +1,1066 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
-    <head>
-        <title>Oaky Tech</title>
-        <meta charset="UTF-8">
-        <meta name="description" content="portfolio website for the UI/UX designer oaky tech">
-        <link rel="stylesheet" href="styles/index.css">
-    </head>
-    <body>
-        <header>
-            <nav>
-                <div id="nav-container">
-                    <div></div>
-                    <div></div>
-                    <div></div>
-                </div>
-            </nav>
-        </header>
-    </body>
+  <head>
+    <title>Oaky Tech</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="portfolio website for the UI/UX designer oaky tech"
+    />
+    <link rel="stylesheet" href="styles/index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <!-- Sidebar -->
+      <nav id="sidebar">
+        <a href="#" onclick="hideSidebar()" class="close-btn">
+          <svg
+            width="26px"
+            height="26px"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M18 6L6 18M6 6L18 18"
+              stroke="#000000"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </a>
+        <a href="#nav-container" onclick="hideSidebar()">Home</a>
+        <a href="#projects" onclick="hideSidebar()">Projects</a>
+        <a href="#services" onclick="hideSidebar()">Services</a>
+        <a href="#tools-and-approach" onclick="hideSidebar()"
+          >Tools & Approach</a
+        >
+        <a href="#contact" onclick="hideSidebar()">Contact</a>
+        <a href="#contact" class="sidebar-hire-btn" onclick="hideSidebar()"
+          >Hire me</a
+        >
+      </nav>
+
+      <!-- Main Nav -->
+      <nav id="nav-container">
+        <div class="logo-container">
+          <img src="images/oakyLogocropped.png" alt="oaky-tech logo icon" />
+          <span>Oaky-Tech</span>
+        </div>
+        <div class="nav-links-container">
+          <a href="#nav-container">Home</a>
+          <a href="#projects">Projects</a>
+          <a href="#services">Services</a>
+          <a href="#about">About</a>
+        </div>
+        <div class="nav-contact-container">
+          <a href="#contact">Contact</a>
+          <a href="#contact" class="hire-btn">Hire me</a>
+
+          <!-- Hamburger menu icon -->
+          <a href="#" onclick="showSidebar()" class="menu-btn">
+            <svg
+              width="26px"
+              height="26px"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M4 6H20M4 12H14M4 18H9"
+                stroke="#000000"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero">
+        <div class="hero-heading-container">
+          <h1>Hello I'm Oaky !</h1>
+          <h2><span>A UI/UX Design</span><span>er</span></h2>
+          <p>
+            <span style="color: rgb(36, 30, 30)"
+              >Solution-oriented mindset, problem</span
+            >-solving enthusiasm, positive<span style="color: rgb(36, 30, 30)">
+              attitude towards challenges, overco</span
+            >ming obstacles with
+            <span style="color: rgb(36, 30, 30)">enthusiasm.</span>
+          </p>
+
+          <div class="hero-btn">
+            <a href="#hire">Hire Me</a>
+            <a href="#downloadcv">Download CV</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects section -->
+      <section id="projects">
+        <h2>Selected Projects</h2>
+        <div class="projects-container">
+          <div class="coffee">
+            <img
+              src="https://private-user-images.githubusercontent.com/244488878/586732334-0c803089-d4b7-46f0-b787-2abfc2958a80.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Nzc3MTcyNzQsIm5iZiI6MTc3NzcxNjk3NCwicGF0aCI6Ii8yNDQ0ODg4NzgvNTg2NzMyMzM0LTBjODAzMDg5LWQ0YjctNDZmMC1iNzg3LTJhYmZjMjk1OGE4MC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwNTAyJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDUwMlQxMDE2MTRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0yYzlkODFjZDYzNWU2M2ZkN2QxNmJkZWM3MThiYjVhMmUxMWUzMGQ4YWY0ODBjYjU0MWNhNjZkMGFlMzg5ZjExJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.nVTtL9Y0bF5NtjiMsgWRshghMeRx5lJfaflWfrufUgU"
+              alt="Image of a coffee web app design"
+            />
+            <h3 class="title">Coffee Ordering Mobile App</h3>
+            <p class="description">
+              Seamless mobile experience for browsing and ordering coffee with
+              an intuitive checkout flow.
+            </p>
+            <a href="" class="project-btn">View Project</a>
+          </div>
+
+          <div class="flow">
+            <img
+              src="https://private-user-images.githubusercontent.com/244488878/586747363-492b37fb-cde7-45ab-bae8-f7c298d2c608.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Nzc3Mjk2MDAsIm5iZiI6MTc3NzcyOTMwMCwicGF0aCI6Ii8yNDQ0ODg4NzgvNTg2NzQ3MzYzLTQ5MmIzN2ZiLWNkZTctNDVhYi1iYWU4LWY3YzI5OGQyYzYwOC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwNTAyJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDUwMlQxMzQxNDBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04ZmFlOTE3NDY4ZjM3MWQzZDk3OWQyZGFlYzUzYThiOTY5NGZmZGI5MWEzNjk1ZjU2MmM5NDI4MzcwNTFmMmZmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.LJa7p9pPbI_VTA59LIt0-049UfpflrEEon8quARPvOY"
+              alt="Image of an authentication flow"
+            />
+            <h3 class="title">Authentication Flow</h3>
+            <p class="description">
+              Simple and intuive sign-up and login experience with minimal user
+              friction.
+            </p>
+            <a href="" class="project-btn">View Project</a>
+          </div>
+
+          <div class="dashboard">
+            <img
+              src="https://private-user-images.githubusercontent.com/244488878/586751964-1e1a5716-fdde-4d09-80b9-e661def9203b.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Nzc3MzI2NzAsIm5iZiI6MTc3NzczMjM3MCwicGF0aCI6Ii8yNDQ0ODg4NzgvNTg2NzUxOTY0LTFlMWE1NzE2LWZkZGUtNGQwOS04MGI5LWU2NjFkZWY5MjAzYi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwNTAyJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDUwMlQxNDMyNTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0yMDI2NGExODM2ZDM1ODI3M2M1NTdkNTk4ZmQ1OTllYjg4MTI0YmM2YjRiY2Y5YjIwNTAzZDIwYjdmMjFkNDQwJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.5rI0eFQGpdA-pCB_l_VStlcS8D9M6oBN-8eyr_Qhsko"
+              alt="Image of a trading interface"
+            />
+            <h3 class="title">Trading Dashboard</h3>
+            <p class="description">
+              Dark-themed interface optimized for real-time data visibility and
+              efficient decision-making.
+            </p>
+            <a href="" class="project-btn">View Project</a>
+          </div>
+
+          <div class="business">
+            <img
+              src="https://private-user-images.githubusercontent.com/244488878/586734055-3cb04552-6a78-4e8d-a5c0-16cf934f1e96.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Nzc3MTg0NjYsIm5iZiI6MTc3NzcxODE2NiwicGF0aCI6Ii8yNDQ0ODg4NzgvNTg2NzM0MDU1LTNjYjA0NTUyLTZhNzgtNGU4ZC1hNWMwLTE2Y2Y5MzRmMWU5Ni5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwNTAyJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDUwMlQxMDM2MDZaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03MTRmNWQ0MjBmOTkxMWJlMDk0YzNlMTE3ZTFhYTU0NTVkYWVkOWM4YWFmZGVhMmEwYjc0OThjODJhMTMzNjk2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.nNwtVYV4dVIBlVcxvRUzR2XY60qhnkMQTFgFHc3jfbI"
+              alt="Image of a business landing page"
+            />
+            <h3 class="title">Business Landing Page</h3>
+            <p class="description">
+              Structured web experience designed to communicate value clearly
+              and drive user action.
+            </p>
+            <a href="" class="project-btn">View Project</a>
+          </div>
+
+          <div class="health">
+            <img
+              src="https://private-user-images.githubusercontent.com/244488878/586727371-d8e0f9cd-1942-43df-82be-3606d1caf9fe.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Nzc3MTQzNDAsIm5iZiI6MTc3NzcxNDA0MCwicGF0aCI6Ii8yNDQ0ODg4NzgvNTg2NzI3MzcxLWQ4ZTBmOWNkLTE5NDItNDNkZi04MmJlLTM2MDZkMWNhZjlmZS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwNTAyJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDUwMlQwOTI3MjBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0xMDE3NThlMWVhMzlkZjA1NWY2MjgxNDBlNjFiZmY5MjQ4MTQ5ZGYzODY5NTlkMzMwNmJjNDdmY2RhMzUwYmFkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.8suj47OZkpsrBIhGtXYvnao5tGFwN2LdO3pdXuof2Rs"
+              alt="Image of a helth tracking app"
+            />
+            <h3 class="title">Cycle Tracking App</h3>
+            <p class="description">
+              User-friendly mobile experience for tracking cycle data with a
+              calm and guided interface.
+            </p>
+            <a href="" class="project-btn">View Project</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- services section -->
+      <section id="services">
+        <hr />
+        <h2>Services</h2>
+        <div class="services-img-container"></div>
+        <div class="services-item-container">
+          <!-- Item 1 -->
+          <div class="services-item">
+            <svg
+              fill="#ffffff"
+              version="1.1"
+              id="Layer_1"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+              viewBox="0 0 32 32"
+              xml:space="preserve"
+              width="64px"
+              height="64px"
+            >
+              <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+              <g
+                id="SVGRepo_tracerCarrier"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              ></g>
+              <g id="SVGRepo_iconCarrier">
+                <path
+                  id="user--experience-design_1_"
+                  d="M16,30.36c-2.605,0-5.093-0.712-7.194-2.058l0.389-0.605 c1.985,1.271,4.338,1.942,6.806,1.942c2.404,0,4.822-0.69,6.808-1.944l0.385,0.609C21.093,29.63,18.539,30.36,16,30.36z M28,26.36 c-1.853,0-3.36-1.508-3.36-3.36s1.508-3.36,3.36-3.36s3.36,1.508,3.36,3.36S29.853,26.36,28,26.36z M28,20.36 c-1.456,0-2.64,1.184-2.64,2.64s1.184,2.64,2.64,2.64s2.64-1.184,2.64-2.64S29.456,20.36,28,20.36z M8,26.36H1 c-0.129,0-0.248-0.069-0.312-0.181s-0.064-0.25,0.001-0.361l3.5-6c0.129-0.221,0.493-0.221,0.622,0l3.5,6 c0.065,0.111,0.065,0.249,0.001,0.361C8.248,26.291,8.129,26.36,8,26.36z M1.627,25.64h5.746L4.5,20.715L1.627,25.64z M21.36,23 h-0.72v-1.683c0-2.16-1.466-4.016-3.565-4.513c-0.15-0.035-0.261-0.163-0.275-0.316c-0.014-0.154,0.071-0.3,0.212-0.363 c0.899-0.4,1.479-1.293,1.479-2.275c0-1.373-1.117-2.49-2.49-2.49s-2.49,1.117-2.49,2.49c0,0.982,0.581,1.875,1.48,2.275 c0.141,0.063,0.226,0.209,0.212,0.362c-0.014,0.154-0.125,0.282-0.275,0.317c-2.1,0.498-3.566,2.353-3.566,4.513V23h-0.72v-1.683 c0-2.221,1.342-4.162,3.347-4.968c-0.745-0.601-1.197-1.515-1.197-2.499c0-1.77,1.44-3.21,3.21-3.21c1.771,0,3.211,1.44,3.211,3.21 c0,0.984-0.452,1.898-1.197,2.499c2.005,0.806,3.347,2.748,3.347,4.968V23H21.36z M29.321,18.027l-0.719-0.055 c0.025-0.321,0.037-0.646,0.037-0.973c0-4.708-2.607-8.993-6.806-11.181l0.332-0.639C26.604,7.493,29.36,12.022,29.36,17 C29.36,17.347,29.347,17.688,29.321,18.027z M2.679,18.027C2.653,17.688,2.64,17.347,2.64,17c0-5,2.756-9.542,7.193-11.855 l0.333,0.639C5.968,7.972,3.36,12.27,3.36,17c0,0.327,0.013,0.651,0.037,0.973L2.679,18.027z M19,7.36h-6 c-0.199,0-0.36-0.161-0.36-0.36V1c0-0.199,0.161-0.36,0.36-0.36h6c0.199,0,0.36,0.161,0.36,0.36v6C19.36,7.199,19.199,7.36,19,7.36z M13.36,6.64h5.28V1.36h-5.28C13.36,1.36,13.36,6.64,13.36,6.64z"
+                ></path>
+                <rect
+                  id="_Transparent_Rectangle"
+                  style="fill: none"
+                  width="32"
+                  height="32"
+                ></rect>
+              </g>
+            </svg>
+            <h3>ui/ux designs</h3>
+            <br />
+            <p>
+              Designing intuitive and engaging digital experiences that solve
+              real user problems.
+            </p>
+            <br />
+            <ul>
+              <li>User Interface Design</li>
+              <li>Wireframing & Prototyping</li>
+              <li>User Experience Optimization</li>
+              <li>Design Systems & Consistency</li>
+            </ul>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="services-item">
+            <svg
+              height="64px"
+              width="64px"
+              version="1.1"
+              id="Layer_1"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+              viewBox="0 0 512 512"
+              xml:space="preserve"
+              fill="#000000"
+            >
+              <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+              <g
+                id="SVGRepo_tracerCarrier"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              ></g>
+              <g id="SVGRepo_iconCarrier">
+                <path
+                  style="fill: #ffffff"
+                  d="M114.864,296.084v19.533v44.914c0,13.594,14.384,21.936,26.491,15.757 c2.941-1.51,6.477-2.506,11.191-2.506c18.835,0,18.835,16.02,37.671,16.02s18.835-16.02,37.682-16.02 c18.835,0,18.835,16.02,37.682,16.02c13.377,0,17.256-8.079,25.118-12.759c7.85-4.669,12.565-13.217,12.565-22.337v-21.719h17.359 c9.601,0,17.371-7.781,17.371-17.371v-39.067c0-9.589-7.77-17.371-17.371-17.371H132.235c-9.589,0-17.371,7.781-17.371,17.371 L114.864,296.084L114.864,296.084z M209.407,202.182h162.87v218.083H37.714V202.182H209.407z"
+                ></path>
+                <path
+                  style="fill: #000000"
+                  d="M136.594,488.535h-99.04c-15.997,0-28.974-12.977-28.974-28.974v-10.161h102.016v13.137 C110.596,476.897,122.233,488.535,136.594,488.535z"
+                ></path>
+                <g>
+                  <path
+                    style="fill: #f2f2f2"
+                    d="M209.407,202.182H37.714v218.083h334.563V202.182H209.407z M209.407,173.048H387.21 c7.839,0,14.201,6.362,14.201,14.201v262.151H110.596H8.58V187.249c0-7.839,6.362-14.201,14.201-14.201H209.407z"
+                  ></path>
+                  <path
+                    style="fill: #f2f2f2"
+                    d="M503.415,449.399v13.137c0,14.361-11.638,25.999-25.999,25.999h-76.005H136.594 c-14.361,0-25.999-11.638-25.999-25.999v-13.137h290.816H503.415z"
+                  ></path>
+                </g>
+                <polygon
+                  style="fill: #000000"
+                  points="229.295,23.463 229.295,147.976 209.407,147.976 187.31,147.976 187.31,23.463 "
+                ></polygon>
+                <path
+                  style="fill: #000000"
+                  d="M132.235,259.18c9.589,0,17.371,7.781,17.371,17.371v39.067c0,4.795-1.945,9.143-5.092,12.278 c-3.147,3.147-7.484,5.092-12.278,5.092c-9.589,0-17.371-7.781-17.371-17.371v-19.533v-19.533 C114.864,266.961,122.645,259.18,132.235,259.18z"
+                ></path>
+                <g>
+                  <path
+                    style="fill: #ffffff"
+                    d="M303.264,332.988v21.719c0,9.12-4.715,17.668-12.565,22.337 c-7.861,4.68-11.741,12.759-25.118,12.759c-18.847,0-18.847-16.02-37.682-16.02c-18.847,0-18.847,16.02-37.682,16.02 s-18.835-16.02-37.671-16.02c-4.715,0-8.251,0.996-11.191,2.506c-12.107,6.179-26.491-2.163-26.491-15.757v-44.914 c0,9.589,7.781,17.371,17.371,17.371H303.264z"
+                  ></path>
+                  <path
+                    style="fill: #ffffff"
+                    d="M337.993,276.551v39.067c0,9.589-7.77,17.371-17.371,17.371h-17.359H132.235 c4.795,0,9.132-1.945,12.278-5.092c3.147-3.135,5.092-7.484,5.092-12.278v-39.067c0-9.589-7.781-17.371-17.371-17.371h188.388 C330.224,259.18,337.993,266.961,337.993,276.551z"
+                  ></path>
+                </g>
+                <path
+                  style="fill: #000000"
+                  d="M503.418,440.817h-93.429V187.245c0-12.56-10.218-22.778-22.776-22.778H217.992v-7.911h11.298 c4.741,0,8.582-3.843,8.582-8.582V23.465c0-4.74-3.841-8.582-8.582-8.582h-41.98c-4.741,0-8.582,3.843-8.582,8.582v124.509 c0,4.74,3.841,8.582,8.582,8.582h13.518v7.911H22.776C10.218,164.468,0,174.685,0,187.245v272.318 c0,20.708,16.848,37.554,37.554,37.554h99.038h264.814h76.012c19.069,0,34.582-15.513,34.582-34.582v-13.136 C512,444.659,508.157,440.817,503.418,440.817z M195.893,32.048h24.816v107.345h-24.816V32.048z M17.165,187.245 c0-3.095,2.517-5.613,5.612-5.613h178.051v11.965H37.712c-4.741,0-8.582,3.843-8.582,8.582v218.091c0,4.74,3.841,8.582,8.582,8.582 h334.564c4.741,0,8.582-3.843,8.582-8.582V202.178c0-4.74-3.841-8.582-8.582-8.582H217.992v-11.965h169.22 c3.094,0,5.612,2.517,5.612,5.613v253.572H17.165V187.245z M96.652,304.667h9.631v55.867c0,9.251,4.688,17.644,12.539,22.453 c8.049,4.931,17.93,5.282,26.435,0.943c1.316-0.672,3.505-1.565,7.285-1.565c6.264,0,8.904,2.245,13.279,5.965 c4.989,4.243,11.823,10.055,24.398,10.055c12.574,0,19.408-5.812,24.397-10.055c4.375-3.72,7.016-5.965,13.279-5.965 c6.265,0,8.906,2.245,13.281,5.966c4.99,4.243,11.824,10.054,24.4,10.054c12.576,0,19.41-5.811,24.4-10.054 c1.752-1.49,3.408-2.897,5.115-3.914c10.33-6.148,16.748-17.533,16.748-29.71v-13.137h8.787c14.31,0,25.951-11.641,25.951-25.951 v-39.068c0-14.308-11.641-25.951-25.951-25.951H132.233c-14.31,0-25.951,11.641-25.951,25.951v10.952h-9.631 c-3.208,0-5.817-2.609-5.817-5.817v-33.852c0-3.208,2.609-5.817,5.817-5.817h98.358c12.672,0,22.981-10.309,22.981-22.98v-8.277 h145.702v200.926H46.294V210.761h154.533v8.277c0,3.206-2.609,5.815-5.817,5.815H96.652c-12.672,0-22.981,10.309-22.981,22.981 v33.852C73.671,294.359,83.98,304.667,96.652,304.667z M126.308,287.502h-2.861V276.55c0-4.844,3.941-8.786,8.786-8.786 c4.845,0,8.786,3.941,8.786,8.786v39.068c0,4.844-3.941,8.786-8.786,8.786c-4.845,0-8.786-3.941-8.786-8.786v-10.951h2.861 c4.741,0,8.582-3.843,8.582-8.582S131.048,287.502,126.308,287.502z M123.447,340.035c2.745,0.991,5.703,1.533,8.786,1.533h162.442 v13.137c0,6.158-3.204,11.891-8.363,14.96c-2.948,1.755-5.343,3.791-7.455,5.588c-4.376,3.72-7.017,5.965-13.281,5.965 c-6.264,0-8.906-2.245-13.281-5.966c-4.99-4.243-11.824-10.054-24.4-10.054c-12.575,0-19.409,5.812-24.398,10.055 c-4.375,3.72-7.016,5.965-13.279,5.965c-6.264,0-8.904-2.245-13.279-5.965c-4.989-4.243-11.823-10.055-24.398-10.055 c-5.614,0-10.549,1.125-15.088,3.441c-3.138,1.603-6.753,1.494-9.668-0.292c-2.757-1.689-4.338-4.536-4.338-7.815v-20.497H123.447z M156.65,324.404c0.991-2.745,1.533-5.703,1.533-8.786V276.55c0-3.083-0.544-6.041-1.533-8.786h163.977 c4.844,0,8.786,3.941,8.786,8.786v39.068c0,4.844-3.941,8.786-8.786,8.786H156.65z M17.165,459.562v-1.58h84.846v4.553 c0,6.349,1.727,12.298,4.725,17.418H37.554C26.311,479.952,17.165,470.805,17.165,459.562z M494.835,462.535 c0,9.604-7.813,17.418-17.418,17.418h-76.012H136.592c-9.604,0-17.416-7.813-17.416-17.418v-4.553h282.23h93.429v4.553H494.835z"
+                ></path>
+              </g>
+            </svg>
+            <h3>Web design</h3>
+            <br />
+            <p>
+              Building visually appealing webspages that deliver seamless user
+              experience across devices
+            </p>
+            <br />
+            <ul>
+              <li>Performance Optimization</li>
+              <li>Landing Page Design</li>
+            </ul>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="services-item">
+            <svg
+              fill="#000000"
+              height="64px"
+              width="64px"
+              version="1.1"
+              id="Layer_1"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+              viewBox="0 0 511.996 511.996"
+              xml:space="preserve"
+              stroke="#000000"
+            >
+              <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+              <g
+                id="SVGRepo_tracerCarrier"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              ></g>
+              <g id="SVGRepo_iconCarrier">
+                <g>
+                  <g>
+                    <path
+                      d="M244.606,137.494c-26.153,0-47.432,21.278-47.432,47.431c0,26.153,21.278,47.432,47.432,47.432 c26.154,0,47.431-21.278,47.431-47.432C292.036,158.77,270.759,137.494,244.606,137.494z M244.606,214.877 c-16.515,0-29.953-13.437-29.953-29.953c0-16.516,13.437-29.952,29.953-29.952c16.515,0,29.952,13.437,29.952,29.952 C274.557,201.44,261.12,214.877,244.606,214.877z"
+                    ></path>
+                  </g>
+                </g>
+                <g>
+                  <g>
+                    <path
+                      d="M452.072,123.043c-17.141,0-31.087,13.946-31.087,31.087c0,17.141,13.946,31.087,31.087,31.087 s31.087-13.946,31.087-31.087C483.158,136.989,469.212,123.043,452.072,123.043z M452.072,167.738 c-7.503,0-13.608-6.105-13.608-13.608s6.104-13.608,13.608-13.608s13.608,6.105,13.608,13.608 C465.679,161.634,459.575,167.738,452.072,167.738z"
+                    ></path>
+                  </g>
+                </g>
+                <g>
+                  <g>
+                    <path
+                      d="M476.794,39.399l-127.09-0.005c-19.411,0-35.203,15.797-35.203,35.214v40.122h-52.404c-0.012,0-0.022-0.001-0.034-0.001 H71.242c-0.022,0-0.044,0.001-0.068,0.001H37.35C16.755,114.73,0,131.486,0,152.08v224.414c0,20.595,16.755,37.35,37.35,37.35 h133.817l-11.799,47.928c-0.01,0.041-0.014,0.083-0.023,0.124c-0.048,0.21-0.086,0.423-0.119,0.639 c-0.016,0.104-0.035,0.207-0.048,0.312c-0.024,0.207-0.035,0.418-0.044,0.632c-0.005,0.107-0.015,0.216-0.016,0.324 c0,0.021-0.003,0.041-0.003,0.061c0,0.261,0.016,0.519,0.038,0.774c0.003,0.033,0.001,0.066,0.005,0.099 c0.031,0.32,0.083,0.636,0.148,0.946c0.008,0.04,0.021,0.078,0.03,0.119c0.061,0.267,0.132,0.53,0.216,0.787 c0.024,0.073,0.054,0.146,0.08,0.219c0.079,0.22,0.164,0.437,0.26,0.649c0.04,0.087,0.083,0.174,0.126,0.26 c0.096,0.193,0.197,0.383,0.305,0.568c0.054,0.091,0.107,0.181,0.164,0.27c0.114,0.179,0.237,0.352,0.364,0.522 c0.043,0.058,0.079,0.121,0.125,0.179c0.02,0.024,0.043,0.047,0.063,0.071c0.154,0.192,0.317,0.374,0.486,0.552 c0.045,0.048,0.086,0.099,0.133,0.146c0.217,0.218,0.444,0.423,0.683,0.616c0.063,0.051,0.129,0.096,0.193,0.146 c0.182,0.14,0.367,0.275,0.559,0.401c0.083,0.054,0.169,0.103,0.254,0.154c0.183,0.111,0.369,0.217,0.562,0.313 c0.089,0.045,0.178,0.087,0.268,0.129c0.197,0.092,0.396,0.175,0.601,0.252c0.09,0.034,0.179,0.068,0.269,0.099 c0.212,0.072,0.428,0.133,0.646,0.189c0.089,0.023,0.175,0.049,0.263,0.068c0.231,0.051,0.465,0.09,0.703,0.121 c0.079,0.01,0.157,0.027,0.238,0.036c0.315,0.034,0.634,0.055,0.957,0.055h105.359h69.171c4.828,0,8.74-3.913,8.74-8.74 c0-4.826-3.912-8.739-8.74-8.739h-58.021l10.161-41.278l152.849-0.005c18.427,0,33.42-14.986,33.42-33.408v-75.6 c17.535-1.994,31.204-16.913,31.204-34.972V74.605C512,55.191,496.206,39.399,476.794,39.399z M359.942,74.605 c0-9.774,7.952-17.726,17.727-17.726h99.125c9.775-0.001,17.727,7.951,17.727,17.726v10.303H359.942V74.605z M359.941,102.385 H494.52v138.593h-4.179l-43.979-48.396c-1.657-1.822-4.006-2.862-6.468-2.862s-4.811,1.039-6.468,2.862l-12.486,13.738 l-31.006-34.107c-1.656-1.821-4.005-2.861-6.467-2.861c-2.461,0-4.81,1.039-6.466,2.862l-17.059,18.768V102.385z M466.723,240.978 h-14.276l-19.695-21.664l7.142-7.859L466.723,240.978z M359.943,216.271l0.347,0.315l23.179-25.501l45.358,49.893h-68.884V216.271 z M331.98,74.609c0-8.911,6.609-16.288,15.175-17.53c-2.978,5.166-4.693,11.147-4.693,17.527V269.86 c0,6.375,1.712,12.355,4.688,17.518c-8.564-1.245-15.171-8.615-15.171-17.518V74.609z M55.301,311.432l70.306-72.26 l93.467,102.804H55.301V311.432z M202.523,297.776l20.999-23.107l61.163,67.305h-41.991v0.001L202.523,297.776z M41.875,396.364 H37.35c-10.957,0.001-19.871-8.913-19.871-19.87V152.08c0-10.957,8.914-19.871,19.871-19.871h4.525 c-2.583,4.74-4.053,10.172-4.053,15.938V380.43C37.822,386.196,39.291,391.625,41.875,396.364z M266.364,455.122h-87.358 l10.161-41.278h87.358L266.364,455.122z M463.317,380.432c0,8.783-7.151,15.929-15.941,15.929H71.242 c-8.79,0-15.941-7.145-15.941-15.929v-20.977h408.016V380.432z M463.317,341.976H308.303l-78.312-86.178 c-1.657-1.822-4.005-2.862-6.468-2.862c-2.462,0-4.811,1.039-6.467,2.862l-26.344,28.987l-58.423-64.245 c-1.622-1.783-3.908-2.818-6.318-2.858c-2.434-0.008-4.731,0.916-6.411,2.644l-64.258,66.043V148.148 c0-8.778,7.133-15.92,15.907-15.938h243.293V269.86c0,19.41,15.792,35.202,35.203,35.202l113.613,0.003V341.976z M494.521,269.859 c0,9.775-7.952,17.727-17.727,17.727l-99.193-0.003c-9.744-0.037-17.66-7.972-17.66-17.724v-11.402h134.579V269.859z"
+                    ></path>
+                  </g>
+                </g>
+              </g>
+            </svg>
+            <h3>Graphics Design</h3>
+            <br />
+            <p>
+              Creating visually compelling designs that communicate brand
+              identity and capture attention
+            </p>
+            <br />
+            <ul>
+              <li>Brand Identity Design</li>
+              <li>Social Media Graphics</li>
+              <li>Marketing Materials</li>
+              <li>Visual Content Creation</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Tools and approach -->
+        <div id="tools-and-approach">
+          <h2>Tools & Approach</h2>
+          <div class="tools">
+            <p>
+              <svg
+                viewBox="0 0 32 32"
+                fill="none"
+                width="64px"
+                height="64px"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                <g
+                  id="SVGRepo_tracerCarrier"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></g>
+                <g id="SVGRepo_iconCarrier">
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M16 16C16 13.7909 17.7909 12 20 12C22.2091 12 24 13.7909 24 16C24 18.2091 22.2091 20 20 20C17.7909 20 16 18.2091 16 16Z"
+                    fill="#1ABCFE"
+                  ></path>
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M8 24C8 21.7909 9.79086 20 12 20H16V24C16 26.2091 14.2091 28 12 28C9.79086 28 8 26.2091 8 24Z"
+                    fill="#0ACF83"
+                  ></path>
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M16 4V12H20C22.2091 12 24 10.2091 24 8C24 5.79086 22.2091 4 20 4H16Z"
+                    fill="#FF7262"
+                  ></path>
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M8 8C8 10.2091 9.79086 12 12 12H16V4H12C9.79086 4 8 5.79086 8 8Z"
+                    fill="#F24E1E"
+                  ></path>
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M8 16C8 18.2091 9.79086 20 12 20H16V12H12C9.79086 12 8 13.7909 8 16Z"
+                    fill="#A259FF"
+                  ></path>
+                </g>
+              </svg>
+              Figma
+            </p>
+
+            <p>
+              <svg
+                version="1.1"
+                id="Layer_1"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+                viewBox="0 0 512 512"
+                xml:space="preserve"
+                width="64px"
+                height="64px"
+                fill="#000000"
+              >
+                <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                <g
+                  id="SVGRepo_tracerCarrier"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></g>
+                <g id="SVGRepo_iconCarrier">
+                  <path
+                    d="M0,304.112V28.56c0-4.896,4.184-8.888,9.288-8.888h436.536c5.104,0,9.288,4,9.288,8.888v275.552H0z"
+                  ></path>
+                  <g>
+                    <path
+                      style="fill: #999999"
+                      d="M455.112,304.112v37.92c0,5.216-4.184,9.488-9.288,9.488H9.288C4.184,351.528,0,347.256,0,342.048 v-37.92L455.112,304.112L455.112,304.112z"
+                    ></path>
+                    <polygon
+                      style="fill: #999999"
+                      points="161.184,417.896 293.92,417.896 284.448,351.528 170.664,351.528 "
+                    ></polygon>
+                  </g>
+                  <g>
+                    <polygon
+                      style="fill: #636363"
+                      points="284.448,351.528 170.664,351.528 164.76,392.888 286.656,366.992 "
+                    ></polygon>
+                    <rect
+                      x="128"
+                      y="417.92"
+                      style="fill: #636363"
+                      width="199.112"
+                      height="9.48"
+                    ></rect>
+                  </g>
+                  <rect
+                    x="55.512"
+                    y="59.144"
+                    style="fill: #999999"
+                    width="156.104"
+                    height="88.8"
+                  ></rect>
+                  <rect
+                    x="55.512"
+                    y="175.848"
+                    style="fill: #e50914"
+                    width="156.104"
+                    height="88.8"
+                  ></rect>
+                  <rect
+                    x="243.496"
+                    y="59.144"
+                    style="fill: #999999"
+                    width="156.104"
+                    height="88.8"
+                  ></rect>
+                  <rect
+                    x="243.496"
+                    y="175.848"
+                    style="fill: #e50914"
+                    width="156.104"
+                    height="88.8"
+                  ></rect>
+                  <path
+                    d="M503.216,492.328H356.8c-4.832,0-8.784-3.952-8.784-8.784V208.28c0-4.832,3.952-8.784,8.784-8.784h146.416 c4.832,0,8.784,3.952,8.784,8.784v275.264C512,488.376,508.048,492.328,503.216,492.328z"
+                  ></path>
+                  <rect
+                    x="356.8"
+                    y="222.928"
+                    width="146.416"
+                    height="234.24"
+                  ></rect>
+                  <g>
+                    <path
+                      style="fill: #999999"
+                      d="M447.424,214.136h-35.136c-1.608,0-2.928-1.32-2.928-2.928l0,0c0-1.608,1.32-2.928,2.928-2.928 h35.136c1.608,0,2.928,1.32,2.928,2.928l0,0C450.352,212.824,449.032,214.136,447.424,214.136z"
+                    ></path>
+                    <path
+                      style="fill: #999999"
+                      d="M447.576,474.76H412.44c-1.608,0-2.928-1.32-2.928-2.928l0,0c0-1.608,1.32-2.928,2.928-2.928h35.136 c1.608,0,2.928,1.32,2.928,2.928l0,0C450.504,473.44,449.184,474.76,447.576,474.76z"
+                    ></path>
+                    <rect
+                      x="374.376"
+                      y="243.848"
+                      style="fill: #999999"
+                      width="50.344"
+                      height="46.76"
+                    ></rect>
+                    <rect
+                      x="435.28"
+                      y="243.848"
+                      style="fill: #999999"
+                      width="50.344"
+                      height="46.76"
+                    ></rect>
+                  </g>
+                  <g>
+                    <rect
+                      x="374.376"
+                      y="302.184"
+                      style="fill: #e50914"
+                      width="50.344"
+                      height="46.76"
+                    ></rect>
+                    <rect
+                      x="435.28"
+                      y="302.184"
+                      style="fill: #e50914"
+                      width="50.344"
+                      height="46.76"
+                    ></rect>
+                  </g>
+                  <g>
+                    <rect
+                      x="374.376"
+                      y="431.528"
+                      style="fill: #ffffff"
+                      width="111.272"
+                      height="4.744"
+                    ></rect>
+                    <rect
+                      x="374.376"
+                      y="412.92"
+                      style="fill: #ffffff"
+                      width="111.272"
+                      height="4.744"
+                    ></rect>
+                    <rect
+                      x="374.376"
+                      y="394.32"
+                      style="fill: #ffffff"
+                      width="111.272"
+                      height="4.744"
+                    ></rect>
+                    <rect
+                      x="374.376"
+                      y="375.712"
+                      style="fill: #ffffff"
+                      width="111.272"
+                      height="4.744"
+                    ></rect>
+                  </g>
+                </g>
+              </svg>
+              Responsive Design
+            </p>
+
+            <p>
+              <svg
+                height="64px"
+                width="64px"
+                version="1.1"
+                id="Layer_1"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+                viewBox="0 0 512 512"
+                xml:space="preserve"
+                fill="#000000"
+              >
+                <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                <g
+                  id="SVGRepo_tracerCarrier"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></g>
+                <g id="SVGRepo_iconCarrier">
+                  <g transform="translate(1 1)">
+                    <g>
+                      <path
+                        style="fill: #ffe100"
+                        d="M263.533,135.533c-5.12,0-8.533-3.413-8.533-8.533V75.8c0-5.12,3.413-8.533,8.533-8.533 c5.12,0,8.533,3.413,8.533,8.533V127C272.067,132.12,268.653,135.533,263.533,135.533z"
+                      ></path>
+                      <path
+                        style="fill: #ffe100"
+                        d="M263.533,442.733c-5.12,0-8.533-3.413-8.533-8.533V383c0-5.12,3.413-8.533,8.533-8.533 c5.12,0,8.533,3.413,8.533,8.533v51.2C272.067,439.32,268.653,442.733,263.533,442.733z"
+                      ></path>
+                      <path
+                        style="fill: #ffe100"
+                        d="M442.733,263.533h-51.2c-5.12,0-8.533-3.413-8.533-8.533s3.413-8.533,8.533-8.533h51.2 c5.12,0,8.533,3.413,8.533,8.533S447.853,263.533,442.733,263.533z"
+                      ></path>
+                      <path
+                        style="fill: #ffe100"
+                        d="M135.533,263.533h-51.2c-5.12,0-8.533-3.413-8.533-8.533s3.413-8.533,8.533-8.533h51.2 c5.12,0,8.533,3.413,8.533,8.533S140.653,263.533,135.533,263.533z"
+                      ></path>
+                      <path
+                        style="fill: #ffe100"
+                        d="M173.08,173.08c-2.56,0-4.267-0.853-5.973-2.56l-35.84-35.84c-3.413-3.413-3.413-8.533,0-11.947 s8.533-3.413,11.947,0l35.84,35.84c3.413,3.413,3.413,8.533,0,11.947C177.347,172.227,174.787,173.08,173.08,173.08z"
+                      ></path>
+                      <path
+                        style="fill: #ffe100"
+                        d="M389.827,389.827c-2.56,0-4.267-0.853-5.973-2.56l-35.84-35.84c-3.413-3.413-3.413-8.533,0-11.947 c3.413-3.413,8.533-3.413,11.947,0l35.84,35.84c3.413,3.413,3.413,8.533,0,11.947 C394.947,389.827,392.387,389.827,389.827,389.827z"
+                      ></path>
+                      <path
+                        style="fill: #ffe100"
+                        d="M353.987,173.08c-2.56,0-4.267-0.853-5.973-2.56c-3.413-3.413-3.413-8.533,0-11.947l35.84-35.84 c3.413-3.413,8.533-3.413,11.947,0c3.413,3.413,3.413,8.533,0,11.947l-35.84,35.84C358.253,172.227,356.547,173.08,353.987,173.08 z"
+                      ></path>
+                      <path
+                        style="fill: #ffe100"
+                        d="M137.24,389.827c-2.56,0-4.267-0.853-5.973-2.56c-3.413-3.413-3.413-8.533,0-11.947l35.84-35.84 c3.413-3.413,8.533-3.413,11.947,0c3.413,3.413,3.413,8.533,0,11.947l-35.84,35.84 C141.507,389.827,138.947,389.827,137.24,389.827z"
+                      ></path>
+                      <path
+                        style="fill: #ffe100"
+                        d="M383,255c0,70.827-57.173,128-128,128s-128-57.173-128-128s57.173-128,128-128S383,184.173,383,255 "
+                      ></path>
+                    </g>
+                    <path
+                      style="fill: #ffa800"
+                      d="M255,127c-4.267,0-8.533,0-12.8,0.853C307.053,133.827,357.4,188.44,357.4,255 s-50.347,121.173-115.2,127.147c4.267,0,8.533,0.853,12.8,0.853c70.827,0,128-57.173,128-128S325.827,127,255,127"
+                    ></path>
+                    <g>
+                      <path
+                        style="fill: #ffe100"
+                        d="M289.133,41.667c0,18.773-15.36,34.133-34.133,34.133s-34.133-15.36-34.133-34.133 S236.227,7.533,255,7.533S289.133,22.893,289.133,41.667"
+                      ></path>
+                      <path
+                        style="fill: #ffe100"
+                        d="M289.133,468.333c0,18.773-15.36,34.133-34.133,34.133s-34.133-15.36-34.133-34.133 c0-18.773,15.36-34.133,34.133-34.133S289.133,449.56,289.133,468.333"
+                      ></path>
+                      <path
+                        style="fill: #ffe100"
+                        d="M468.333,289.133c-18.773,0-34.133-15.36-34.133-34.133s15.36-34.133,34.133-34.133 c18.773,0,34.133,15.36,34.133,34.133S487.107,289.133,468.333,289.133"
+                      ></path>
+                    </g>
+                    <path
+                      style="fill: #ffa800"
+                      d="M468.333,220.867c-2.56,0-5.973,0.853-8.533,0.853c14.507,3.413,25.6,17.067,25.6,33.28 s-11.093,29.013-25.6,33.28c2.56,0.853,5.973,0.853,8.533,0.853c18.773,0,34.133-15.36,34.133-34.133 S487.107,220.867,468.333,220.867"
+                    ></path>
+                    <g>
+                      <path
+                        style="fill: #ffe100"
+                        d="M41.667,289.133c-18.773,0-34.133-15.36-34.133-34.133s15.36-34.133,34.133-34.133 S75.8,236.227,75.8,255S60.44,289.133,41.667,289.133"
+                      ></path>
+                      <path
+                        style="fill: #ffe100"
+                        d="M128.707,80.067c13.653,13.653,13.653,34.987,0,48.64c-13.653,13.653-34.987,13.653-48.64,0 c-13.653-13.653-13.653-34.987,0-48.64S115.053,66.413,128.707,80.067"
+                      ></path>
+                      <path
+                        style="fill: #ffe100"
+                        d="M429.933,381.293c13.653,13.653,13.653,34.987,0,48.64c-13.653,13.653-34.987,13.653-48.64,0 c-13.653-13.653-13.653-34.987,0-48.64C394.947,368.493,416.28,368.493,429.933,381.293"
+                      ></path>
+                    </g>
+                    <path
+                      style="fill: #ffffff"
+                      d="M41.667,220.867c2.56,0,5.973,0.853,8.533,0.853c-14.507,3.413-25.6,17.067-25.6,33.28 s11.093,29.013,25.6,33.28c-2.56,0-5.973,0.853-8.533,0.853c-18.773,0-34.133-15.36-34.133-34.133S22.893,220.867,41.667,220.867"
+                    ></path>
+                    <g>
+                      <path
+                        style="fill: #ffe100"
+                        d="M429.933,128.707c-13.653,13.653-34.987,13.653-48.64,0c-13.653-13.653-13.653-34.987,0-48.64 s34.987-13.653,48.64,0C443.587,93.72,443.587,115.053,429.933,128.707"
+                      ></path>
+                      <path
+                        style="fill: #ffe100"
+                        d="M128.707,429.933c-13.653,13.653-34.987,13.653-48.64,0s-13.653-34.987,0-48.64 c13.653-13.653,34.987-13.653,48.64,0C141.507,394.947,141.507,416.28,128.707,429.933"
+                      ></path>
+                    </g>
+                    <path
+                      style="fill: #63d3fd"
+                      d="M253.293,383c28.16,0,53.76-8.533,75.093-23.893c-2.56-2.56-4.267-3.413-5.12-4.267l-37.547-17.92 c-5.12-2.56-7.68-6.827-7.68-11.947V311.32c0.853-0.853,2.56-2.56,3.413-4.267c5.12-6.827,8.533-14.507,11.947-22.187 c5.12-1.707,8.533-5.973,8.533-10.24v-15.36c0-3.413-1.707-5.973-4.267-8.533V229.4c0,0,4.267-33.28-42.667-33.28 s-42.667,33.28-42.667,33.28v21.333c-2.56,1.707-4.267,5.12-4.267,8.533v15.36c0,4.267,2.56,7.68,5.12,9.387 c4.267,16.213,14.507,28.16,14.507,28.16v13.653c0,5.12-2.56,9.387-7.68,11.947l-34.987,17.92c-0.853,0-2.56,2.56-5.12,5.973 C201.24,374.467,225.987,383,253.293,383"
+                    ></path>
+                    <path
+                      d="M255,391.533c-75.093,0-136.533-61.44-136.533-136.533S179.907,118.467,255,118.467S391.533,179.907,391.533,255 S330.093,391.533,255,391.533z M255,135.533c-65.707,0-119.467,53.76-119.467,119.467S189.293,374.467,255,374.467 S374.467,320.707,374.467,255S320.707,135.533,255,135.533z"
+                    ></path>
+                    <path
+                      d="M253.293,391.533c-28.16,0-54.613-8.533-77.653-23.893c-1.707-1.707-3.413-3.413-3.413-5.973s0-5.12,1.707-6.827 c5.12-5.973,5.973-7.68,7.68-7.68l34.987-17.92c1.707-0.853,2.56-2.56,2.56-4.267V313.88c-3.413-4.267-9.387-13.653-12.8-25.6 c-4.267-3.413-6.827-8.533-6.827-14.507v-15.36c0-4.267,1.707-8.533,4.267-11.947V229.4c0-3.413-0.853-16.213,8.533-27.307 c8.533-10.24,23.04-15.36,42.667-15.36s33.28,5.12,42.667,15.36c9.387,11.093,9.387,23.893,8.533,27.307v17.92 c2.56,3.413,4.267,7.68,4.267,11.947v15.36c0,6.827-4.267,13.653-10.24,17.067c-2.56,7.68-6.827,14.507-11.093,21.333 c-0.853,0.853-0.853,1.707-1.707,2.56v11.093c0,1.707,0.853,3.413,3.413,4.267l37.547,17.92c0.853,0.853,1.707,0.853,6.827,5.12 c1.707,1.707,2.56,4.267,2.56,6.827s-1.707,5.12-3.413,6.827C309.613,383,282.307,391.533,253.293,391.533z M195.267,359.96 c17.92,9.387,37.547,14.507,58.027,14.507s40.96-5.12,58.88-15.36L282.307,344.6c-7.68-3.413-12.8-11.093-12.8-19.627V311.32 c0-2.56,0.853-4.267,2.56-5.973c0.853-0.853,1.707-2.56,2.56-3.413c4.267-5.973,7.68-12.8,10.24-19.627 c0.853-2.56,3.413-4.267,5.973-5.12c0.853,0,2.56-0.853,2.56-2.56v-15.36c0-0.853-0.853-1.707-0.853-1.707 c-1.707-2.56-3.413-4.267-3.413-6.827V229.4v-0.853c0,0,0.853-8.533-5.12-14.507c-5.12-6.827-15.36-10.24-29.013-10.24 s-23.893,3.413-29.867,9.387c-5.973,5.973-5.12,14.507-5.12,14.507v0.853v21.333c0,2.56-0.853,5.12-2.56,6.827 c0,0-0.853,0.853-0.853,1.707v15.36c0,0.853,0.853,1.707,1.707,2.56c1.707,0.853,3.413,3.413,3.413,5.12 c3.413,13.653,11.947,23.893,11.947,24.747c1.707,1.707,1.707,3.413,1.707,5.973v13.653c0,8.533-4.267,15.36-11.947,19.627 L195.267,359.96z"
+                    ></path>
+                    <path
+                      d="M255,84.333c-23.893,0-42.667-18.773-42.667-42.667S231.107-1,255-1s42.667,18.773,42.667,42.667 S278.893,84.333,255,84.333z M255,16.067c-14.507,0-25.6,11.093-25.6,25.6s11.093,25.6,25.6,25.6c14.507,0,25.6-11.093,25.6-25.6 S269.507,16.067,255,16.067z"
+                    ></path>
+                    <path
+                      d="M255,511c-23.893,0-42.667-18.773-42.667-42.667c0-23.893,18.773-42.667,42.667-42.667s42.667,18.773,42.667,42.667 C297.667,492.227,278.893,511,255,511z M255,442.733c-14.507,0-25.6,11.093-25.6,25.6c0,14.507,11.093,25.6,25.6,25.6 c14.507,0,25.6-11.093,25.6-25.6C280.6,453.827,269.507,442.733,255,442.733z"
+                    ></path>
+                    <path
+                      d="M468.333,297.667c-23.893,0-42.667-18.773-42.667-42.667s18.773-42.667,42.667-42.667C492.227,212.333,511,231.107,511,255 S492.227,297.667,468.333,297.667z M468.333,229.4c-14.507,0-25.6,11.093-25.6,25.6c0,14.507,11.093,25.6,25.6,25.6 c14.507,0,25.6-11.093,25.6-25.6C493.933,240.493,482.84,229.4,468.333,229.4z"
+                    ></path>
+                    <path
+                      d="M41.667,297.667C17.773,297.667-1,278.893-1,255s18.773-42.667,42.667-42.667S84.333,231.107,84.333,255 S65.56,297.667,41.667,297.667z M41.667,229.4c-14.507,0-25.6,11.093-25.6,25.6c0,14.507,11.093,25.6,25.6,25.6 s25.6-11.093,25.6-25.6C67.267,240.493,56.173,229.4,41.667,229.4z"
+                    ></path>
+                    <path
+                      d="M255,135.533c-5.12,0-8.533-3.413-8.533-8.533V75.8c0-5.12,3.413-8.533,8.533-8.533s8.533,3.413,8.533,8.533V127 C263.533,132.12,260.12,135.533,255,135.533z"
+                    ></path>
+                    <path
+                      d="M255,442.733c-5.12,0-8.533-3.413-8.533-8.533V383c0-5.12,3.413-8.533,8.533-8.533s8.533,3.413,8.533,8.533v51.2 C263.533,439.32,260.12,442.733,255,442.733z"
+                    ></path>
+                    <path
+                      d="M434.2,263.533H383c-5.12,0-8.533-3.413-8.533-8.533s3.413-8.533,8.533-8.533h51.2c5.12,0,8.533,3.413,8.533,8.533 S439.32,263.533,434.2,263.533z"
+                    ></path>
+                    <path
+                      d="M127,263.533H75.8c-5.12,0-8.533-3.413-8.533-8.533s3.413-8.533,8.533-8.533H127c5.12,0,8.533,3.413,8.533,8.533 S132.12,263.533,127,263.533z"
+                    ></path>
+                    <path
+                      d="M103.96,146.627c-11.093,0-22.187-4.267-29.867-12.8c-7.68-7.68-12.8-18.773-12.8-29.867s4.267-22.187,12.8-29.867 c7.68-7.68,18.773-12.8,29.867-12.8s22.187,4.267,29.867,12.8s12.8,18.773,12.8,29.867s-4.267,22.187-12.8,29.867 C126.147,142.36,115.907,146.627,103.96,146.627z M103.96,78.36c-6.827,0-13.653,2.56-17.92,7.68 c-5.12,5.12-7.68,11.093-7.68,17.92s2.56,13.653,7.68,17.92c9.387,9.387,26.453,9.387,35.84,0c5.12-5.12,7.68-11.093,7.68-17.92 s-2.56-12.8-7.68-17.92C117.613,80.92,110.787,78.36,103.96,78.36z"
+                    ></path>
+                    <path
+                      d="M406.04,448.707c-11.093,0-22.187-4.267-29.867-12.8c-16.213-16.213-16.213-43.52,0-60.587 c7.68-7.68,18.773-12.8,29.867-12.8c11.093,0,22.187,4.267,29.867,12.8c7.68,7.68,12.8,18.773,12.8,29.867 s-4.267,22.187-12.8,29.867C428.227,444.44,417.133,448.707,406.04,448.707z M406.04,380.44c-6.827,0-13.653,2.56-17.92,7.68 c-10.24,10.24-10.24,26.453,0,35.84c9.387,9.387,26.453,9.387,35.84,0c5.12-5.12,7.68-11.093,7.68-17.92s-2.56-13.653-7.68-17.92 C418.84,383.853,412.867,380.44,406.04,380.44z"
+                    ></path>
+                    <path
+                      d="M406.04,146.627c-11.093,0-22.187-4.267-29.867-12.8c-7.68-8.533-12.8-18.773-12.8-29.867s4.267-22.187,12.8-29.867 c7.68-7.68,18.773-12.8,29.867-12.8c11.093,0,22.187,4.267,29.867,12.8c7.68,7.68,12.8,18.773,12.8,29.867 s-4.267,22.187-12.8,29.867C427.373,141.507,417.133,146.627,406.04,146.627z M406.04,78.36c-6.827,0-13.653,2.56-17.92,7.68 c-5.12,5.12-7.68,11.093-7.68,17.92c0,6.827,2.56,13.653,7.68,17.92c9.387,9.387,26.453,9.387,35.84,0 c5.12-5.12,7.68-11.093,7.68-17.92s-2.56-13.653-7.68-17.92C418.84,80.92,412.867,78.36,406.04,78.36z"
+                    ></path>
+                    <path
+                      d="M103.96,448.707c-11.093,0-22.187-4.267-29.867-12.8c-7.68-7.68-12.8-18.773-12.8-29.867 c0-11.093,4.267-22.187,12.8-29.867c7.68-7.68,18.773-12.8,29.867-12.8s22.187,4.267,29.867,12.8 c7.68,8.533,12.8,18.773,12.8,29.867c0,11.093-4.267,22.187-12.8,29.867C125.293,443.587,115.907,448.707,103.96,448.707z M103.96,380.44c-6.827,0-13.653,2.56-17.92,7.68c-5.12,5.12-7.68,11.093-7.68,17.92s2.56,13.653,7.68,17.92 c9.387,9.387,26.453,9.387,35.84,0c5.12-5.12,7.68-11.093,7.68-17.92s-2.56-13.653-7.68-17.92 C117.613,383,110.787,380.44,103.96,380.44z"
+                    ></path>
+                    <path
+                      d="M164.547,173.08c-2.56,0-4.267-0.853-5.973-2.56l-35.84-35.84c-3.413-3.413-3.413-8.533,0-11.947s8.533-3.413,11.947,0 l35.84,35.84c3.413,3.413,3.413,8.533,0,11.947C168.813,172.227,166.253,173.08,164.547,173.08z"
+                    ></path>
+                    <path
+                      d="M381.293,389.827c-2.56,0-4.267-0.853-5.973-2.56l-35.84-35.84c-3.413-3.413-3.413-8.533,0-11.947 c3.413-3.413,8.533-3.413,11.947,0l35.84,35.84c3.413,3.413,3.413,8.533,0,11.947C386.413,389.827,383.853,389.827,381.293,389.827 z"
+                    ></path>
+                    <path
+                      d="M345.453,173.08c-2.56,0-4.267-0.853-5.973-2.56c-3.413-3.413-3.413-8.533,0-11.947l35.84-35.84 c3.413-3.413,8.533-3.413,11.947,0c3.413,3.413,3.413,8.533,0,11.947l-35.84,35.84C349.72,172.227,348.013,173.08,345.453,173.08z"
+                    ></path>
+                    <path
+                      d="M128.707,389.827c-2.56,0-4.267-0.853-5.973-2.56c-3.413-3.413-3.413-8.533,0-11.947l35.84-35.84 c3.413-3.413,8.533-3.413,11.947,0c3.413,3.413,3.413,8.533,0,11.947l-35.84,35.84 C132.973,389.827,130.413,389.827,128.707,389.827z"
+                    ></path>
+                  </g>
+                </g></svg
+              >User-Centered Design
+            </p>
+
+            <p>
+              <svg
+                width="64px"
+                height="64px"
+                viewBox="-2.85 0 13.101 13.101"
+                xmlns="http://www.w3.org/2000/svg"
+                fill="#000000"
+              >
+                <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                <g
+                  id="SVGRepo_tracerCarrier"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></g>
+                <g id="SVGRepo_iconCarrier">
+                  <g id="prototyping" transform="translate(-65.026 34.253)">
+                    <path
+                      id="path154"
+                      d="M66.031-31.7l-.513-.471v9.035h.513V-31.7"
+                      fill="#498a76"
+                    ></path>
+                    <path
+                      id="path156"
+                      d="M67-32.763l-.716-.854-.675.855.674.62L67-32.763"
+                      fill="#7dc3aa"
+                    ></path>
+                    <path
+                      id="path158"
+                      d="M65.518-21.644H67.1v-1.005H65.518v1.005"
+                      fill="#a3dac1"
+                    ></path>
+                    <path
+                      id="path160"
+                      d="M70.849-33.76v12.117h1.087V-33.76H70.849"
+                      fill="#a3dac1"
+                    ></path>
+                    <path
+                      id="path162"
+                      d="M66.523-23.141H67.1V-32.2l-.574.5v8.56"
+                      fill="#498a76"
+                    ></path>
+                    <path
+                      id="path164"
+                      d="M69.271-32.49h.656a.246.246,0,0,1,.246.246.246.246,0,0,1-.246.246h-.656v1.168h.656a.247.247,0,0,1,.246.246.246.246,0,0,1-.246.246h-.656v1.169h.656a.246.246,0,0,1,.246.246.247.247,0,0,1-.246.246h-.656v1.168h.656a.247.247,0,0,1,.246.246.246.246,0,0,1-.246.246h-.656v1.169h.656a.246.246,0,0,1,.246.246.247.247,0,0,1-.246.246h-.656v1.168h.656a.246.246,0,0,1,.246.246.246.246,0,0,1-.246.246h-.656v2.051h1.087V-33.76H69.271v1.271"
+                      fill="#a3dac1"
+                    ></path>
+                    <path
+                      id="path166"
+                      d="M67.1-23.141h-.574V-31.7l.574-.5Zm0,1.5H65.518v-1.005H67.1ZM65.518-32.175l.513.471v8.564h-.513Zm.765-1.442.716.854-.717.621-.674-.62Zm.183-.547a.236.236,0,0,0-.192-.088.246.246,0,0,0-.19.094l-1,1.271a.246.246,0,0,0-.053.153V-21.4a.246.246,0,0,0,.246.246h2.071a.246.246,0,0,0,.246-.246V-32.735a.247.247,0,0,0-.058-.158l-1.066-1.271"
+                      fill="#171a1c"
+                    ></path>
+                    <path
+                      id="path168"
+                      d="M70.849-21.644V-33.76h1.087v12.117Zm-.492,0H69.271v-2.051h.656a.246.246,0,0,0,.246-.246.246.246,0,0,0-.246-.246h-.656v-1.168h.656a.247.247,0,0,0,.246-.246.246.246,0,0,0-.246-.246h-.656v-1.169h.656a.246.246,0,0,0,.246-.246.247.247,0,0,0-.246-.246h-.656v-1.168h.656a.247.247,0,0,0,.246-.246.246.246,0,0,0-.246-.246h-.656v-1.169h.656a.246.246,0,0,0,.246-.246.247.247,0,0,0-.246-.246h-.656V-32h.656a.246.246,0,0,0,.246-.246.246.246,0,0,0-.246-.246h-.656V-33.76h1.087Zm1.579-12.609H69.271a.493.493,0,0,0-.492.492v12.117a.493.493,0,0,0,.492.492h2.665a.493.493,0,0,0,.492-.492V-33.76a.493.493,0,0,0-.492-.492"
+                      fill="#171a1c"
+                    ></path>
+                  </g>
+                </g>
+              </svg>
+              Prototyping
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- About section -->
+      <section id="about"></section>
+    </main>
+
+    <!-- Footer section -->
+    <footer>
+      <!-- contact section -->
+      <section id="contact">
+        <div class="contact-info">
+          <h2>Contact Me</h2>
+          <p>
+            <a href="https://wa.link/1zznqz"
+              ><svg
+                fill="#246b59"
+                height="30px"
+                width="30px"
+                version="1.1"
+                id="Capa_1"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+                viewBox="0 0 52 52"
+                xml:space="preserve"
+                stroke="#246b59"
+              >
+                <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                <g
+                  id="SVGRepo_tracerCarrier"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></g>
+                <g id="SVGRepo_iconCarrier">
+                  <g>
+                    <g>
+                      <path
+                        d="M26,0C11.663,0,0,11.663,0,26c0,4.891,1.359,9.639,3.937,13.762C2.91,43.36,1.055,50.166,1.035,50.237 c-0.096,0.352,0.007,0.728,0.27,0.981c0.263,0.253,0.643,0.343,0.989,0.237L12.6,48.285C16.637,50.717,21.26,52,26,52 c14.337,0,26-11.663,26-26S40.337,0,26,0z M26,50c-4.519,0-8.921-1.263-12.731-3.651c-0.161-0.101-0.346-0.152-0.531-0.152 c-0.099,0-0.198,0.015-0.294,0.044l-8.999,2.77c0.661-2.413,1.849-6.729,2.538-9.13c0.08-0.278,0.035-0.578-0.122-0.821 C3.335,35.173,2,30.657,2,26C2,12.767,12.767,2,26,2s24,10.767,24,24S39.233,50,26,50z"
+                      ></path>
+                      <path
+                        d="M42.985,32.126c-1.846-1.025-3.418-2.053-4.565-2.803c-0.876-0.572-1.509-0.985-1.973-1.218 c-1.297-0.647-2.28-0.19-2.654,0.188c-0.047,0.047-0.089,0.098-0.125,0.152c-1.347,2.021-3.106,3.954-3.621,4.058 c-0.595-0.093-3.38-1.676-6.148-3.981c-2.826-2.355-4.604-4.61-4.865-6.146C20.847,20.51,21.5,19.336,21.5,18 c0-1.377-3.212-7.126-3.793-7.707c-0.583-0.582-1.896-0.673-3.903-0.273c-0.193,0.039-0.371,0.134-0.511,0.273 c-0.243,0.243-5.929,6.04-3.227,13.066c2.966,7.711,10.579,16.674,20.285,18.13c1.103,0.165,2.137,0.247,3.105,0.247 c5.71,0,9.08-2.873,10.029-8.572C43.556,32.747,43.355,32.331,42.985,32.126z M30.648,39.511 c-10.264-1.539-16.729-11.708-18.715-16.87c-1.97-5.12,1.663-9.685,2.575-10.717c0.742-0.126,1.523-0.179,1.849-0.128 c0.681,0.947,3.039,5.402,3.143,6.204c0,0.525-0.171,1.256-2.207,3.293C17.105,21.48,17,21.734,17,22c0,5.236,11.044,12.5,13,12.5 c1.701,0,3.919-2.859,5.182-4.722c0.073,0.003,0.196,0.028,0.371,0.116c0.36,0.181,0.984,0.588,1.773,1.104 c1.042,0.681,2.426,1.585,4.06,2.522C40.644,37.09,38.57,40.701,30.648,39.511z"
+                      ></path>
+                    </g>
+                  </g>
+                </g></svg></a
+            ><a href="https://wa.link/1zznqz" target="_blank">@Oaky-Tech</a>
+          </p>
+
+          <p>
+            <a href="techwithoaky@gmail.com"
+              ><svg
+                width="30px"
+                height="30px"
+                viewBox="0 0 24.00 24.00"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                stroke=""
+                transform="matrix(1, 0, 0, 1, 0, 0)rotate(0)"
+              >
+                <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                <g
+                  id="SVGRepo_tracerCarrier"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke="#CCCCCC"
+                  stroke-width="2.112"
+                ></g>
+                <g id="SVGRepo_iconCarrier">
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M17.3545 22.2324C15.3344 21.7262 11.1989 20.2994 7.44979 16.5503C3.70068 12.8012 2.27383 8.66565 1.76771 6.64556C1.47684 5.48465 2.00061 4.3644 2.88872 3.73003L5.21698 2.067C6.57925 1.09394 8.47435 1.42413 9.42727 2.80057L10.8931 4.91783C11.5153 5.81657 11.3006 7.04836 10.4112 7.68371L9.24237 8.51856C9.41926 9.19516 9.96942 10.5846 11.6924 12.3076C13.4154 14.0306 14.8049 14.5808 15.4815 14.7577L16.3164 13.5889C16.9517 12.6994 18.1835 12.4848 19.0822 13.107L21.1995 14.5728C22.5759 15.5257 22.9061 17.4208 21.9331 18.7831L20.27 21.1113C19.6357 21.9995 18.5154 22.5232 17.3545 22.2324ZM8.864 15.1361C12.2734 18.5454 16.0358 19.8401 17.8406 20.2923C18.1044 20.3584 18.4233 20.2559 18.6426 19.9489L20.3056 17.6206C20.63 17.1665 20.5199 16.5348 20.0611 16.2172L17.9438 14.7514L17.0479 16.0056C16.6818 16.5182 16.0047 16.9203 15.2163 16.7502C14.2323 16.5378 12.4133 15.8569 10.2782 13.7218C8.14313 11.5868 7.46222 9.76776 7.24991 8.78376C7.0798 7.99537 7.48184 7.31827 7.99442 6.95215L9.24868 6.05625L7.78288 3.93899C7.46524 3.48017 6.83354 3.37011 6.37945 3.69446L4.0512 5.3575C3.74416 5.57681 3.64165 5.89571 3.70774 6.15949C4.15992 7.96424 5.45462 11.7267 8.864 15.1361Z"
+                    fill="#246b59"
+                  ></path>
+                  <path
+                    d="M23 7C23 7.55228 22.5523 8 22 8C21.4477 8 21 7.55228 21 7V4.41421L16.7216 8.69265C16.331 9.08318 15.6979 9.08317 15.3073 8.69265C14.9168 8.30213 14.9168 7.66896 15.3073 7.27844L19.5858 3L17 3C16.4477 3 16 2.55228 16 2C16 1.44772 16.4477 1 17 1L21 1C22.1046 1 23 1.89543 23 3V7Z"
+                    fill="#246b59"
+                  ></path>
+                </g></svg
+            ></a>
+            <a href="tel:+2347078662474" target="_blank">+2347078662474</a>
+          </p>
+
+          <div class="contact-links-container">
+            <a
+              href="https://youtube.com/@techjourneywithoaky?si=Nd7s-oyJbzK_cHMR"
+              target="_blank"
+            >
+              <svg
+                viewBox="0 0 48 48"
+                id="a"
+                xmlns="http://www.w3.org/2000/svg"
+                fill="#9b9b9b"
+                stroke="#9b9b9b"
+              >
+                <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                <g
+                  id="SVGRepo_tracerCarrier"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></g>
+                <g id="SVGRepo_iconCarrier">
+                  <defs>
+                    <style>
+                      .b {
+                        fill: none;
+                        stroke: #ffffff;
+                        stroke-linecap: round;
+                        stroke-linejoin: round;
+                      }
+                    </style>
+                  </defs>
+                  <g>
+                    <line class="b" x1="12" y1="39" x2="36" y2="39"></line>
+                    <rect
+                      class="b"
+                      x="4.5"
+                      y="9"
+                      width="39"
+                      height="26"
+                      rx="2"
+                      ry="2"
+                    ></rect>
+                  </g>
+                  <polygon
+                    class="b"
+                    points="29.8597 22 20.1403 16.404 20.1403 27.596 29.8597 22"
+                  ></polygon>
+                </g>
+              </svg>
+            </a>
+
+            <a href="https://x.com/techwithoakyy" target="_blank">
+              <svg
+                viewBox="-4.6 -4.6 29.20 29.20"
+                xmlns="http://www.w3.org/2000/svg"
+                fill="#9b9b9b"
+                stroke="#9b9b9b"
+              >
+                <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                <g
+                  id="SVGRepo_tracerCarrier"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                ></g>
+                <g id="SVGRepo_iconCarrier">
+                  <path
+                    fill="#ffffff"
+                    fill-rule="evenodd"
+                    d="M20,3.89414472 C19.2641845,4.21529021 18.473566,4.43237024 17.6434684,4.52978778 C18.4904484,4.02991562 19.1413322,3.23830222 19.4472943,2.29557658 C18.6545979,2.75837382 17.7761905,3.09486065 16.8419412,3.27537714 C16.0936587,2.49092304 15.0272067,2 13.846993,2 C11.5811072,2 9.74377622,3.80823319 9.74377622,6.03937612 C9.74377622,6.35566351 9.78013844,6.66428024 9.85026557,6.9601125 C6.44000883,6.7916134 3.41675,5.18332907 1.39293274,2.73919714 C1.03969975,3.33597545 0.837369973,4.03017131 0.837369973,4.77013552 C0.837369973,6.17156737 1.56175733,7.4075684 2.6627534,8.13219126 C1.99031207,8.11096906 1.35760944,7.92917412 0.804384245,7.62694963 C0.803864784,7.64382511 0.803864784,7.6604449 0.803864784,7.67783176 C0.803864784,9.63436461 2.2180954,11.2669394 4.09490539,11.6384556 C3.75076296,11.730248 3.38843941,11.7798517 3.01416828,11.7798517 C2.74950327,11.7798517 2.49263016,11.7547942 2.24199057,11.7074917 C2.76404815,13.3119407 4.27931379,14.4801841 6.07482825,14.5129123 C4.67046738,15.5960113 2.9014454,16.2421376 0.978922899,16.2421376 C0.64776697,16.2421376 0.321286184,16.2232166 1.39282525e-13,16.1856303 C1.81577341,17.3316287 3.9725725,18 6.28962508,18 C13.8368635,18 17.9639754,11.8453081 17.9639754,6.50805421 C17.9639754,6.33316287 17.9598197,6.15852723 17.9520278,5.98491434 C18.7543342,5.41575045 19.4501513,4.70416773 20,3.89414472 L20,3.89414472 Z"
+                  ></path>
+                </g>
+              </svg>
+            </a>
+            <a href=""
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+              >
+                <rect width="24" height="24" rx="6" fill="lightgray" />
+                <path
+                  d="M16 8h-2a1 1 0 0 0-1 1v2h3l-.5 3H13v7h-3v-7H8v-3h2V9a4 4 0 0 1 4-4h2v3z"
+                  fill="black"
+                /></svg
+            ></a>
+
+            <a href=""
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+              >
+                <defs>
+                  <linearGradient
+                    id="instaGrad"
+                    x1="0%"
+                    y1="100%"
+                    x2="100%"
+                    y2="0%"
+                  >
+                    <stop offset="0%" style="stop-color: #f09433" />
+                    <stop offset="25%" style="stop-color: #e6683c" />
+                    <stop offset="50%" style="stop-color: #dc2743" />
+                    <stop offset="75%" style="stop-color: #cc2366" />
+                    <stop offset="100%" style="stop-color: #bc1888" />
+                  </linearGradient>
+                </defs>
+                <rect width="24" height="24" rx="6" fill="lightgray" />
+                <rect
+                  x="6"
+                  y="6"
+                  width="12"
+                  height="12"
+                  rx="4"
+                  stroke="black"
+                  stroke-width="2"
+                  fill="none"
+                />
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="3"
+                  stroke="black"
+                  stroke-width="2"
+                  fill="none"
+                />
+                <circle cx="16.5" cy="7.5" r="1" fill="black" /></svg
+            ></a>
+          </div>
+
+          <button type="button">Download CV</button>
+        </div>
+
+        <!-- Inner contact container -->
+        <div class="contact-form-container">
+          <form action="" id="contact-form">
+            <input type="text" id="name" placeholder="Enter Your Name" />
+
+            <input
+              type="email"
+              id="email"
+              placeholder="Enter a valid email address"
+            />
+
+            <textarea
+              name="text"
+              id="message"
+              rows="7"
+              placeholder="Enter your message"
+            ></textarea>
+
+            <button type="submit">Submit</button>
+          </form>
+        </div>
+      </section>
+    </footer>
+
+    <script>
+      function showSidebar() {
+        const sidebar = document.querySelector("#sidebar");
+        sidebar.style.display = "flex";
+      }
+
+      function hideSidebar() {
+        const sidebar = document.querySelector("#sidebar");
+        sidebar.style.display = "none";
+      }
+    </script>
+  </body>
 </html>
