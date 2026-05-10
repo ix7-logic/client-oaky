@@ -1,6 +1,6 @@
 <!doctype html>
 <html>
-  <head>
+   <head>
     <title>Oaky Tech</title>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -15,6 +15,9 @@
       href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@300..700&display=swap"
       rel="stylesheet"
     />
+
+    <link rel="preload" as="image" href="images/oakyLogocropped.png" />
+    <link rel="preload" as="image" href="images/hero-image.jpg" />
   </head>
   <body>
     <header>
@@ -111,7 +114,8 @@
           <div class="coffee">
             <img
               src="images/coffee-ordering-ui.png"
-              alt="Image of a coffee web app design" loading="lazy"
+              alt="Image of a coffee web app design"
+              loading="lazy"
             />
             <h3 class="title">Coffee Ordering Mobile App</h3>
             <p class="description">
@@ -124,7 +128,8 @@
           <div class="flow">
             <img
               src="images/authentication flow ui.png"
-              alt="Image of an authentication flow" loading="lazy"
+              alt="Image of an authentication flow"
+              loading="lazy"
             />
             <h3 class="title">Authentication Flow</h3>
             <p class="description">
@@ -137,7 +142,8 @@
           <div class="dashboard">
             <img
               src="images/trading_ui.png"
-              alt="Image of a trading interface" loading="lazy"
+              alt="Image of a trading interface"
+              loading="lazy"
             />
             <h3 class="title">Trading Dashboard</h3>
             <p class="description">
@@ -150,7 +156,8 @@
           <div class="business">
             <img
               src="images/business ui mockup.png"
-              alt="Image of a business landing page" loading="lazy"
+              alt="Image of a business landing page"
+              loading="lazy"
             />
             <h3 class="title">Business Landing Page</h3>
             <p class="description">
@@ -163,7 +170,8 @@
           <div class="health">
             <img
               src="images/health-tracking-app.png"
-              alt="Image of a helth tracking app" loading="lazy"
+              alt="Image of a helth tracking app"
+              loading="lazy"
             />
             <h3 class="title">Cycle Tracking App</h3>
             <p class="description">
@@ -1037,16 +1045,25 @@
               name="access_key"
               value="8fe9f34b-3afc-48b6-8e81-288e60ddfca0"
             />
-            <input type="text" id="name" placeholder="Enter Your Name" />
+            <input
+              type="text"
+              id="name"
+              name="name"
+              required
+              placeholder="Enter Your Name"
+            />
 
             <input
               type="email"
               id="email"
+              name="email"
+              required
               placeholder="Enter a valid email address"
             />
 
             <textarea
-              name="text"
+              name="message"
+              required
               id="message"
               rows="7"
               placeholder="Enter your message"
