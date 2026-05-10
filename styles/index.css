@@ -36,7 +36,7 @@ html {
 }
 
 body {
-  margin-top: 14rem;
+  margin-top: 11rem;
   font-family: "Inter", arial, sans-serif;
   background-color: var(--background-primary);
   color: var(--text-primary);
